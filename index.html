@@ -221,9 +221,9 @@ details input:not([type=radio]){color:#f1e9cc;border-bottom-color:#5d8a70}
   <div class="stage" id="stage">
     <div class="letter" aria-hidden="true">
       <div class="im">CT</div>
-      <p>Thân gửi</p>
-      <b id="inGuest">bạn</b>
-      <p>Cảm ơn bạn đã dành thời gian<br>chung vui cùng Tài trong ngày<br>khép lại những năm tháng quân trường.</p>
+      <p>Kính gửi</p>
+      <b id="inGuest">Quý khách</b>
+      <p>Cảm ơn sự hiện diện quý báu<br>trong ngày Tài khép lại<br>những năm tháng quân trường.</p>
       <span class="orn"><i></i></span>
       <span class="when">Thứ Năm 24.12.2026 · Lễ 08:30<br>Đón khách từ 09:30 · Học viện Kỹ thuật Quân sự</span>
       <small>Kéo xuống để xem thiệp</small>
@@ -394,7 +394,7 @@ details input:not([type=radio]){color:#f1e9cc;border-bottom-color:#5d8a70}
   const showGuest = () => {
     const g = readGuest();
     $('pGuest').textContent = g;
-    $('inGuest').textContent = g || 'bạn';
+    $('inGuest').textContent = g || 'Quý khách';
     if (g) { $('gLead').textContent = g; if (!$('rName').value) $('rName').value = g; }
   };
   showGuest();
