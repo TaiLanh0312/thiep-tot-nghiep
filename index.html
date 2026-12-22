@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thiệp tốt nghiệp Lương Chí Tài</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tailanh0312.github.io/thiep-tot-nghiep/">
+<meta property="og:title" content="Thiệp mời dự lễ tốt nghiệp - Lương Chí Tài">
+<meta property="og:description" content="Thứ Năm 24.12.2026 · Lễ 08:30 · Đón khách từ 09:30 · Học viện Kỹ thuật Quân sự">
+<meta property="og:image" content="https://tailanh0312.github.io/thiep-tot-nghiep/bia.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1350">
+<meta name="claude:search" content="Thiệp mời dự lễ tốt nghiệp dạng trang web: bìa nhung xanh lá viền vàng trên nền giấy ngà, cành nguyệt quế vàng, dấu sáp đỏ niêm phong; bấm Mở thiệp thì dấu sáp nứt, vệt sáng vàng lướt qua và bìa tan dần thành trang thư. Bên trong có lời mời, đếm ngược, lịch trình, địa điểm kèm lưu ý mang căn cước và gửi xe, xác nhận tham dự và nhạc nền hộp nhạc. Giống thiệp cưới online sang trọng.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Be+Vietnam+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--green:#174332;--deep:#0d2c21;--ivory:#faf6ec;--paper:#fffdf7;--gold:#b59249;--gold-s:#d9c48f;--gold-l:#f5df9b;--ink:#2a3d31;--muted:#6b7468;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--script:"Great Vibes","Cormorant Garamond",cursive;--sans:"Be Vietnam Pro",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--deep);color:var(--ink);font:300 16px/1.75 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:#e8d49a;color:#0d2c21}
+input,textarea{caret-color:var(--green)}
+html{scrollbar-color:#b59249 #0d2c21}
+button,input,textarea{font:inherit}
+:is(button,a,input,textarea,label):focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 34px;font-family:var(--serif);font-size:18px;font-style:italic;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fbf3dc;font-weight:400;letter-spacing:.02em;cursor:pointer;transition:background .6s var(--ease),color .6s var(--ease),box-shadow .6s var(--ease),transform .6s var(--ease)}
+.pill:active{transform:scale(.98)}
+.pill:hover{background:#1f5640;box-shadow:0 8px 24px #17433226}
+.pill.line{background:transparent;color:var(--green)}
+.pill.line:hover{background:#17433210}
+
+/* ---------- Bìa ---------- */
+.cover{position:relative;overflow:hidden;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px 16px 28px;text-align:center;background:radial-gradient(at 50% 10%,#3f5f47 0,#143a29 48%,#081d15 100%)}
+.stage{position:relative;width:min(100%,500px,calc(76svh * .8));aspect-ratio:1080/1350}
+.poster,.letter{position:absolute;inset:0;border-radius:3px;container-type:inline-size}
+.poster{background:url(bia.jpg) center/cover;box-shadow:0 24px 60px #04140dcc,0 2px 6px #04140d66;overflow:hidden;color:var(--green);transition:opacity 1.8s var(--ease),transform 2.2s var(--ease),filter 1.8s var(--ease)}
+.poster::after{content:"";position:absolute;inset:-20% -60%;background:linear-gradient(105deg,transparent 40%,#fff6d655 48%,#fffbe9aa 50%,#fff6d655 52%,transparent 60%);transform:translateX(-70%);pointer-events:none}
+.stage:not(.open) .poster::after{animation:sheen 8s var(--ease) 2.4s infinite}
+@keyframes sheen{0%{transform:translateX(-70%)}30%,100%{transform:translateX(70%)}}
+.stage.glint .poster::after{animation:none;transition:transform 1.6s var(--ease);transform:translateX(70%)}
+.stage.open .poster{opacity:0;transform:scale(1.04);filter:blur(6px) brightness(1.08);pointer-events:none}
+.letter{border-radius:46% 46% 4px 4px / 24% 24% 4px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3.2cqw;padding:13% 11%;text-align:center;color:var(--green);background:radial-gradient(120% 90% at 50% 30%,#fffdf7,#f6efdd 70%,#efe4c8);box-shadow:0 24px 60px #04140dcc;opacity:0;transform:scale(.96);filter:blur(4px);transition:opacity 1.8s var(--ease) .4s,transform 2.2s var(--ease) .4s,filter 1.8s var(--ease) .4s;pointer-events:none}
+.letter>*{opacity:0;transform:translateY(10px);transition:opacity 1.4s var(--ease),transform 1.6s var(--ease)}
+.stage.open .letter>*{opacity:1;transform:none}
+.stage.open .letter>:nth-child(1){transition-delay:0.70s}
+.stage.open .letter>:nth-child(2){transition-delay:0.86s}
+.stage.open .letter>:nth-child(3){transition-delay:1.02s}
+.stage.open .letter>:nth-child(4){transition-delay:1.18s}
+.stage.open .letter>:nth-child(5){transition-delay:1.34s}
+.stage.open .letter>:nth-child(6){transition-delay:1.50s}
+.stage.open .letter>:nth-child(7){transition-delay:1.66s}
+
+.letter::before,.letter::after{content:"";position:absolute;inset:3.2cqw;border:1px solid #c9a64899;border-radius:inherit;pointer-events:none}
+.letter::after{inset:4.8cqw;border-color:#c9a64844}
+.stage.open .letter{opacity:1;transform:none;filter:none;pointer-events:auto}
+.letter .im{width:17cqw;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#fff3c4,#d8b45a 55%,#9c7a35);font:italic 600 7.4cqw/1 var(--serif);color:#6b4f12;text-shadow:0 1px 0 #fff3c4;box-shadow:0 4px 14px #9c7a3540}
+.letter p{margin:0;font:italic 500 4.9cqw/1.5 var(--serif);color:var(--ink)}
+.letter b{font:400 11.5cqw/1 var(--script);color:#8a2a1c;margin:-1cqw 0}
+.letter .when{font:500 4.2cqw/1.5 var(--serif);color:var(--green);letter-spacing:.04em}
+.letter small{font:300 3.2cqw/1.4 var(--sans);color:#8a7440}
+.orn{display:flex;align-items:center;gap:2.4cqw}
+.orn i,.div i,.p-star i{width:7px;height:7px;transform:rotate(45deg);border:1px solid var(--gold);flex:none}
+.p-star i{width:1.6cqw;height:1.6cqw;background:#b59249}
+.orn::before,.orn::after{content:"";width:14cqw;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn::after{transform:scaleX(-1)}
+
+.medal{position:absolute;left:50%;top:2.6%;width:16.6%;aspect-ratio:1;transform:translateX(-50%);display:grid;place-items:center}
+.mono{font:italic 600 7.8cqw/1 var(--serif);letter-spacing:-.02em;color:#8a6a22;text-shadow:0 1px 0 #fff3c4,0 -1px 0 #6b4f12;transform:translateY(-.3cqw)}
+.pt{position:absolute;left:6%;right:6%;top:26.5%;bottom:16.5%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;background:radial-gradient(40% 30% at 50% 36%,#fbf6ea99,#fbf6ea00)}
+.pt>:not(.p-date){text-shadow:0 0 .8cqw #fbf6ea,0 0 1.8cqw #fbf6ea,0 0 3.2cqw #fbf6eacc}
+.pt>*{margin:0}
+.p-school{font:600 4.3cqw/1.1 var(--serif);letter-spacing:.08em;color:#7a6128;text-transform:uppercase}
+.p-en{margin-top:-1.2cqw;font:italic 500 3.6cqw/1.1 var(--serif);color:#8f773f;display:flex;align-items:center;gap:2.4cqw}
+.p-en::before,.p-en::after,.p-star::before,.p-star::after{content:"";width:9cqw;height:1px;background:#b59249}
+.p-title{font:600 5cqw/1.1 var(--serif);letter-spacing:.07em;text-transform:uppercase;color:var(--deep)}
+.p-star{display:flex;align-items:center;gap:3cqw;color:#9c7c35;font-size:3cqw;line-height:1}
+.p-star::before,.p-star::after{width:20cqw}
+.p-name{white-space:nowrap;font:400 12.6cqw/1.1 var(--script);color:#0f3524;padding:0 5cqw .4cqw;margin:-1.6cqw 0 -.6cqw;background:linear-gradient(90deg,transparent,#b59249 20%,#b59249 80%,transparent) bottom/100% 1px no-repeat}
+.p-invite{font:italic 600 4.8cqw/1.3 var(--serif);color:var(--deep)}
+.p-guest{margin-top:-1.8cqw;font:400 8cqw/1.1 var(--script);color:#8a2a1c}
+.p-guest:empty{display:none}
+.p-text{font:italic 500 4.2cqw/1.36 var(--serif);color:var(--deep)}
+.p-date{display:flex;align-items:center;gap:2.6cqw}
+.p-date::before,.p-date::after{content:"";width:9cqw;height:4px;border-block:1px solid #b59249}
+.p-date b{display:block;padding:1.5cqw 7.5cqw;font:600 6.4cqw/1 var(--serif);letter-spacing:.04em;color:#f5df9b;background:linear-gradient(180deg,#1f5a40,#0f3424);clip-path:polygon(5% 0,95% 0,100% 50%,95% 100%,5% 100%,0 50%)}
+.p-when{margin-top:-1.6cqw;padding:.6cqw 3.2cqw;font:600 3.5cqw/1.2 var(--sans);color:#0f3524;letter-spacing:.02em;background:#fbf6eaf2;border:1px solid #b5924999;border-radius:999px;box-shadow:0 .4cqw 1.6cqw #17433218}
+
+.seal{position:absolute;right:0;top:50%;width:19%;aspect-ratio:1;transform:translate(46%,-50%);z-index:3;pointer-events:none;transition:opacity .9s var(--ease);filter:drop-shadow(0 4px 6px #3a060466)}
+.seal:not(.press):not(.broken){animation:breathe 4s ease-in-out infinite}
+@keyframes breathe{50%{transform:translate(46%,-50%) scale(1.04)}}
+.seal svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transition:transform 1.4s var(--ease),opacity 1.2s var(--ease)}
+.seal .crack{opacity:0;transition:opacity .12s}
+.seal.cracked .crack{opacity:1}
+.seal.press{animation:press .28s var(--ease)}
+@keyframes press{50%{transform:translate(46%,-50%) scale(.94)}}
+.seal.broken .sl{transform:translate(-18%,26%) rotate(-14deg);opacity:0}
+.seal.broken .sr{transform:translate(16%,34%) rotate(12deg);opacity:0}
+
+.open-btn{min-width:200px;border-color:#f0d68e;background:linear-gradient(135deg,#fff4d2,#d4b36a);color:var(--deep);font-weight:500;box-shadow:0 8px 28px #061b12aa}
+.open-btn:hover{background:linear-gradient(135deg,#fff8e2,#dcbd78);box-shadow:0 10px 32px #061b12cc}
+.open-btn:disabled{cursor:default}
+.cap{margin:0;color:#d9cfae;font:italic 400 17px/1.4 var(--serif);letter-spacing:.04em}
+.stage,.open-btn,.cap{position:relative;z-index:1}
+.dust{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.dust i{position:absolute;bottom:-12px;width:var(--z);height:var(--z);border-radius:50%;background:radial-gradient(#fff3c4,#d8b45a 55%,transparent 70%);opacity:0;animation:rise var(--d) linear var(--w) infinite}
+@keyframes rise{12%,80%{opacity:var(--o)}100%{opacity:0;transform:translate(var(--dx),-108svh)}}
+.cover>.open-btn,.cover>.cap{animation:enter 1.6s var(--ease) both}.cover>.cap{animation-delay:.5s}.cover>.stage{animation:enter 1.8s var(--ease) both}.cover>.open-btn{animation-delay:.3s}
+@keyframes enter{from{opacity:0;transform:translateY(16px)}}
+
+/* ---------- Bên trong ---------- */
+.inv{background:var(--ivory) radial-gradient(90% 50% at 50% 0,#fffdf7,transparent);animation:soft 1.4s var(--ease) both}
+.inv[hidden]{display:none}
+@keyframes soft{from{opacity:0}}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:clamp(18px,5vw,48px);padding:16px 12px;background:#faf6ecd9;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #d9c48f66;color:var(--green);font:italic 500 18px/1 var(--serif)}
+nav a{position:relative;white-space:nowrap;padding:4px 0}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .4s var(--ease)}
+nav a:hover::after{transform:none}
+.sec{max-width:760px;margin:0 auto;padding:96px 24px;text-align:center}
+.div{display:flex;align-items:center;justify-content:center;gap:16px;max-width:760px;margin:0 auto}
+.div::before,.div::after{content:"";width:min(120px,28vw);height:1px;background:linear-gradient(90deg,transparent,var(--gold-s))}
+.div::after{transform:scaleX(-1)}
+h1,h2{font-family:var(--serif);font-style:italic;font-weight:500;color:var(--green);margin:0;line-height:1.06;text-wrap:balance;letter-spacing:-.005em}
+h1{font-size:clamp(46px,8.4vw,80px)}
+h2{font-size:clamp(38px,6vw,56px)}
+.date{margin:0 0 14px;font:italic 500 20px/1.4 var(--serif);color:#8a6f33}
+.frame{position:relative;max-width:620px;margin:0 auto;padding:clamp(100px,17vw,150px) clamp(24px,6vw,60px) clamp(52px,7vw,68px);background:radial-gradient(120% 70% at 50% 0,#fffefa,#fbf6ea);border:1px solid #d9c48f;border-radius:999px 999px 12px 12px / 300px 300px 12px 12px;box-shadow:0 40px 80px -40px #17433248,0 2px 10px #1743320d}
+.frame::before{content:"";position:absolute;inset:10px;border:1px solid #d9c48f80;border-radius:inherit;pointer-events:none}
+.lead{max-width:33em;margin:26px auto 0;font-size:17px;line-height:1.95;color:var(--ink);text-wrap:pretty}
+.lead em{font:italic 600 1.2em/1 var(--serif);color:var(--green)}
+.sign{margin:26px 0 2px;font:400 clamp(46px,8vw,62px)/1.15 var(--script);color:var(--green)}
+.cohort{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+.count{display:flex;justify-content:center;margin:44px auto 0;max-width:460px}
+.count div{flex:1;padding:4px 0}
+.count div+div{border-left:1px solid #d9c48f}
+.count b{display:block;font:500 clamp(36px,6.6vw,50px)/1 var(--serif);color:var(--green);font-variant-numeric:lining-nums tabular-nums}
+.count span{font:italic 500 16px/2 var(--serif);color:#8a6f33}
+
+.tl{list-style:none;margin:44px auto 0;padding:0;max-width:520px;position:relative}
+.tl li{position:relative}
+.tl li:not(:last-child)::after{content:"";display:block;width:1px;height:44px;margin:20px auto;background:linear-gradient(var(--gold-s),transparent)}
+.tl .t{display:inline-block;font:italic 500 26px/1.3 var(--serif);color:#8a6f33}
+.tl h3{margin:4px auto 4px;font:600 22px/1.35 var(--serif);color:var(--green)}
+.tl p{margin:0 auto;max-width:420px;text-wrap:balance;font-size:15px;color:var(--muted)}
+
+.loc{max-width:520px;margin:40px auto 0}
+.loc svg{width:30px;color:var(--gold)}
+.loc h3{margin:12px 0 6px;font:500 clamp(26px,5vw,34px)/1.25 var(--serif);color:var(--green)}
+.loc p{margin:0 0 26px;color:var(--muted)}
+.nh{margin:72px 0 26px;font:italic 500 clamp(30px,4.8vw,36px)/1.2 var(--serif);color:var(--green)}
+.notes{list-style:none;margin:0 auto;padding:0;max-width:560px;text-align:left}
+.notes li{display:flex;gap:18px;align-items:flex-start;padding:20px 4px;border-top:1px solid #d9c48f99}
+.notes li:last-child{border-bottom:1px solid #d9c48f99}
+.notes svg{width:26px;flex:none;color:var(--gold);margin-top:3px}
+.notes b{display:block;font:600 21px/1.3 var(--serif);color:var(--green);margin-bottom:3px}
+.notes p{margin:0;text-wrap:pretty;color:var(--muted);font-size:15px;line-height:1.7}
+
+.sub{color:var(--muted);max-width:480px;margin:14px auto 34px}
+form,.done{max-width:520px;margin:0 auto;text-align:left}
+form>label,legend{display:block;margin:28px 0 6px;font:italic 500 21px/1.4 var(--serif);color:var(--green)}
+form>label:first-child{margin-top:0}
+.req{color:#a16f31}.opt{font:300 14px var(--sans);color:var(--muted)}
+input:not([type=radio]),textarea{display:block;width:100%;padding:10px 2px;font-size:16px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid #c9b88a;border-radius:0;resize:vertical;transition:border-color .3s}
+input:not([type=radio]):focus,textarea:focus{outline:0;border-bottom-color:var(--green);box-shadow:0 1px 0 var(--green)}
+input::placeholder,textarea::placeholder{color:#a09a86}
+fieldset{border:0;margin:0;padding:0}
+.choices{display:grid;gap:10px;margin-top:6px}
+.ch{display:flex;gap:14px;align-items:center;padding:14px 18px;background:var(--paper);border:1px solid #e2d6b8;border-radius:999px;cursor:pointer;transition:border-color .5s var(--ease),background .5s var(--ease)}
+.ch:hover{border-color:var(--gold-s)}
+.ch:has(input:checked){border-color:var(--green);background:#eef2e6}
+.ch input{width:18px;height:18px;margin:0;flex:none;accent-color:var(--green)}
+.ch strong{font:600 19px/1.3 var(--serif);color:var(--green)}
+.ch small{display:block;color:var(--muted);font-size:14px;line-height:1.4}
+.err{color:#953323;font-size:15px;min-height:1.4em;margin:14px 0 0}
+form .pill{width:100%;margin-top:8px}
+.done{text-align:center}
+.done[hidden]{display:none}
+.done h3{margin:0 0 8px;font:italic 500 34px/1.25 var(--serif);color:var(--green)}
+.msg{white-space:pre-wrap;text-align:left;background:var(--paper);border:1px solid #d9c48f;padding:16px 18px;margin:18px 0;font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+footer{text-align:center;color:#efe5c6;background:radial-gradient(at top,#245238,#0c2d20);padding:88px 20px 48px;border-radius:48% 48% 0 0 / 56px 56px 0 0}
+footer h2{color:#f7e7b9}
+footer .sign{font-size:clamp(50px,9vw,68px)}
+footer p{max-width:460px;margin:18px auto;line-height:1.85;color:#d9cfae}
+footer .sign{color:#f0d68e}
+.fbtn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 24px;font:italic 500 17px/1 var(--serif);border:1px solid #b4a77480;border-radius:999px;background:transparent;color:#efe0b3;font-size:15px;cursor:pointer;transition:background .3s}
+.fbtn:hover{background:#ffffff12}
+details{max-width:520px;margin:34px auto 0;text-align:left;border-top:1px solid #ffffff1f;padding-top:12px}
+summary{cursor:pointer;color:#bdb796;font-size:14px;min-height:44px;display:flex;align-items:center;justify-content:center}
+details label{display:block;font-size:14px;margin:14px 0 4px;color:#d6d3bb}
+details input:not([type=radio]){color:#f1e9cc;border-bottom-color:#5d8a70}
+.gout{display:block;margin:14px 0;padding:12px;border-radius:6px;background:#0f3323;color:#f0d68e;font-size:14px;overflow-wrap:anywhere}
+
+#music{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:9;width:46px;height:46px;border-radius:50%;border:1px solid #d9c48f;background:#faf6ecee;color:var(--green);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px #0d2c2130}
+#music[hidden]{display:none}
+#music.on svg{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@supports (animation-timeline:view()){
+  .sec>h2,.tl li,.loc,.nh,.notes li,.sec>.sub,.sec>form,footer>*{animation:bloom linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+}
+@keyframes bloom{from{opacity:0;transform:translateY(22px);filter:blur(6px)}}
+.petal{position:fixed;top:-16px;width:7px;height:11px;border-radius:80% 0 80% 0;z-index:11;pointer-events:none;animation:drift cubic-bezier(.3,.1,.5,1) forwards}
+@keyframes drift{30%{transform:translate(calc(var(--dx) * -.6),32vh) rotate(160deg)}65%{transform:translate(var(--dx),70vh) rotate(300deg)}to{transform:translate(calc(var(--dx) * .3),108vh) rotate(460deg)}}
+
+@media(max-width:640px){
+  .sec{padding:60px 20px}
+  nav{gap:20px;font-size:14px}
+  .frame{padding:92px 20px 44px;border-radius:999px 999px 10px 10px / 200px 200px 10px 10px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}.petal{display:none}}
+</style>
+</head>
+<body>
+
+<header class="cover" id="top">
+  <div class="dust" id="dust" aria-hidden="true"></div>
+  <div class="stage" id="stage">
+    <div class="letter" aria-hidden="true">
+      <div class="im">CT</div>
+      <p>Thân gửi</p>
+      <b id="inGuest">bạn</b>
+      <p>Cảm ơn bạn đã dành thời gian<br>chung vui cùng Tài trong ngày<br>khép lại những năm tháng quân trường.</p>
+      <span class="orn"><i></i></span>
+      <span class="when">Thứ Năm 24.12.2026 · Lễ 08:30<br>Đón khách từ 09:30 · Học viện Kỹ thuật Quân sự</span>
+      <small>Kéo xuống để xem thiệp</small>
+    </div>
+    <div class="poster" role="img" aria-label="Thiệp mời dự lễ tốt nghiệp Lương Chí Tài, Học viện Kỹ thuật Quân sự, 24.12.2026">
+      <div class="medal" aria-hidden="true"><span class="mono">CT</span></div>
+      <div class="pt">
+        <p class="p-school">Học viện Kỹ thuật Quân sự</p>
+        <p class="p-en">Military Technical Academy</p>
+        <p class="p-title">Thư mời dự lễ tốt nghiệp</p>
+        <p class="p-star" aria-hidden="true"><i></i></p>
+        <p class="p-name">Lương Chí Tài</p>
+        <p class="p-invite">Trân trọng kính mời</p>
+        <p class="p-guest" id="pGuest"></p>
+        <p class="p-text">Đến tham dự và chung vui cùng Tài<br>trong ngày lễ tốt nghiệp.</p>
+        <p class="p-date"><b>24.12.2026</b></p>
+        <p class="p-when">Lễ 08:30 · Đón khách từ 09:30</p>
+      </div>
+    </div>
+    <div class="seal" id="seal" aria-hidden="true">
+      <svg viewBox="0 0 100 100" class="sl"><defs>
+        <radialGradient id="wx" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#d9473b"/><stop offset=".55" stop-color="#a51d16"/><stop offset="1" stop-color="#6e0e0a"/></radialGradient>
+        <clipPath id="cl"><path d="M-10-10H52L46 30 55 52 44 74 50 110H-10Z"/></clipPath>
+        <clipPath id="cr"><path d="M52-10H110V110H50L44 74 55 52 46 30Z"/></clipPath>
+        <g id="wax">
+          <path d="M50 4c7 0 9 4 15 5s11-1 14 4 1 9 4 14 8 7 8 13-4 8-4 14 4 9 1 15-8 5-11 10-2 10-8 12-9-2-15-1-9 6-15 5-8-6-14-8-11 0-14-5 1-10-3-14-9-6-9-12 5-8 5-14-6-9-3-14 9-4 12-9 2-11 8-13 9 2 14 0 6-6 13-6Z" fill="url(#wx)"/>
+          <circle cx="50" cy="50" r="31" fill="none" stroke="#5e0b08" stroke-opacity=".55" stroke-width="2.5"/>
+          <circle cx="50" cy="50" r="31" fill="none" stroke="#f08a7c" stroke-opacity=".35" stroke-width="1" transform="translate(-.8 -.8)"/>
+          <text x="50" y="61" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-weight="700" font-size="32" fill="#5e0b08" fill-opacity=".75">CT</text>
+          <text x="49.2" y="60.2" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-weight="700" font-size="32" fill="#f5a596" fill-opacity=".45">CT</text>
+        </g></defs>
+        <use href="#wax" clip-path="url(#cl)"/>
+      </svg>
+      <svg viewBox="0 0 100 100" class="sr"><use href="#wax" clip-path="url(#cr)"/><path class="crack" d="M52 4 46 30 55 52 44 74 50 96" fill="none" stroke="#3a0604" stroke-width="2" stroke-linejoin="round"/></svg>
+    </div>
+  </div>
+  <button class="pill open-btn" id="openBtn" type="button">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    <span id="openLbl">Mở thiệp</span>
+  </button>
+  <p class="cap">Khóa 57 · Học viện Kỹ thuật Quân sự</p>
+</header>
+
+<main class="inv" id="inv" hidden>
+  <nav aria-label="Nội dung thiệp">
+    <a href="#loi-moi">Lời mời</a>
+    <a href="#lich-trinh">Lịch trình</a>
+    <a href="#dia-diem">Địa điểm</a>
+    <a href="#xac-nhan">Xác nhận</a>
+  </nav>
+
+  <section class="sec" id="loi-moi">
+    <div class="frame">
+      <p class="date">Thứ Năm, ngày 24 tháng 12 năm 2026</p>
+      <h1>Mình tốt nghiệp rồi!</h1>
+      <div class="div" style="margin-top:26px" aria-hidden="true"><i></i></div>
+      <p class="lead">Sau hơn 5 năm học tập và rèn luyện dưới mái trường quân đội, một chặng đường thật đáng nhớ đã khép lại. Tài trân trọng kính mời <em id="gLead">gia đình, thầy cô, người thân và bạn bè</em> đến chung vui và lưu giữ những khoảnh khắc ý nghĩa trong ngày lễ tốt nghiệp.</p>
+      <p class="sign">Lương Chí Tài</p>
+      <p class="cohort">Học viên Khóa 57 · Lớp Tự động hóa chỉ huy<br>Học viện Kỹ thuật Quân sự</p>
+      <div class="count" id="count" aria-live="polite">
+        <div><b id="cd">0</b><span>ngày</span></div>
+        <div><b id="ch">0</b><span>giờ</span></div>
+        <div><b id="cm">0</b><span>phút</span></div>
+        <div><b id="cs">0</b><span>giây</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="div" aria-hidden="true"><i></i></div>
+
+  <section class="sec" id="lich-trinh">
+    <h2>Lịch trình ngày vui</h2>
+    <ol class="tl">
+      <li><span class="t">08:30</span><h3>Lễ tốt nghiệp</h3><p>Buổi lễ chính thức tại Hội trường A, Học viện Kỹ thuật Quân sự.</p></li>
+      <li><span class="t">09:30</span><h3>Đón khách</h3><p>Tài ra cổng chính đón mọi người.</p></li>
+      <li><span class="t">Sau buổi lễ</span><h3>Gặp mặt và lưu niệm</h3><p>Chụp ảnh kỷ niệm và tham quan Học viện cùng Tài.</p></li>
+    </ol>
+  </section>
+
+  <div class="div" aria-hidden="true"><i></i></div>
+
+  <section class="sec" id="dia-diem">
+    <h2>Địa điểm</h2>
+    <div class="loc">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      <h3>Hội trường A<br>Học viện Kỹ thuật Quân sự</h3>
+      <p>236 Hoàng Quốc Việt, Bắc Từ Liêm, Hà Nội</p>
+      <a class="pill line" href="https://www.google.com/maps/search/?api=1&query=H%E1%BB%8Dc%20vi%E1%BB%87n%20K%E1%BB%B9%20thu%E1%BA%ADt%20Qu%C3%A2n%20s%E1%BB%B1%20236%20Ho%C3%A0ng%20Qu%E1%BB%91c%20Vi%E1%BB%87t%20H%C3%A0%20N%E1%BB%99i" target="_blank" rel="noopener noreferrer">Xem trên Google Maps</a>
+    </div>
+    <h3 class="nh">Lưu ý khi đến Học viện</h3>
+    <ul class="notes">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><circle cx="8.5" cy="11" r="2.3"/><path d="M5.2 16c.6-1.6 1.9-2.4 3.3-2.4s2.7.8 3.3 2.4M14.5 10h4.5M14.5 13.5h3"/></svg><div><b>Mang theo căn cước công dân</b><p>Học viện kiểm tra giấy tờ tại cổng. Mỗi người cần mang CCCD bản gốc của mình để vào dự lễ.</p></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9.5 17V7h3.6a3 3 0 0 1 0 6H9.5"/></svg><div><b>Gửi xe</b><p>Gửi xe máy và ô tô theo hướng dẫn của cán bộ trực ở cổng chính. Đến sớm sẽ dễ tìm chỗ hơn.</p></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Có mặt khoảng 09:30</b><p>Thủ tục vào cổng mất một lúc. Đến sớm vài phút để Tài ra cổng chính đón mọi người.</p></div></li>
+    </ul>
+  </section>
+
+  <div class="div" aria-hidden="true"><i></i></div>
+
+  <section class="sec" id="xac-nhan">
+    <h2>Xác nhận tham dự</h2>
+    <p class="sub">Để Tài biết trước và chuẩn bị đón mọi người chu đáo hơn.</p>
+    <form id="rsvp" novalidate>
+      <label for="rName">Họ và tên <span class="req">*</span></label>
+      <input id="rName" name="name" maxlength="100" autocomplete="name" placeholder="Tên của bạn">
+      <fieldset>
+        <legend>Bạn đến khung giờ nào? <span class="req">*</span></legend>
+        <div class="choices">
+          <label class="ch"><input type="radio" name="att" id="att1" value="Mình sẽ đến lúc 09:30."><span><strong>Đến lúc 09:30</strong><small>Tài đón tại cổng chính</small></span></label>
+          <label class="ch"><input type="radio" name="att" id="att2" value="Mình sẽ đến muộn hơn một chút."><span><strong>Đến muộn hơn</strong><small>Ghé chụp ảnh và chung vui cùng Tài</small></span></label>
+          <label class="ch"><input type="radio" name="att" id="att3" value="Tiếc quá, mình không thể đến được."><span><strong>Không thể đến</strong><small>Gửi lời chúc mừng tới Tài</small></span></label>
+        </div>
+      </fieldset>
+      <label for="rWish">Lời chúc gửi Tài <span class="opt">(không bắt buộc)</span></label>
+      <textarea id="rWish" name="wish" rows="3" maxlength="1000" placeholder="Gửi Tài một lời chúc nhé…"></textarea>
+      <p class="err" id="rErr" role="alert"></p>
+      <button class="pill" type="submit">Gửi hồi âm</button>
+    </form>
+    <div class="done" id="done" hidden>
+      <h3>Lời nhắn đã sẵn sàng</h3>
+      <p class="sub" style="margin-bottom:0">Bạn sao chép lời nhắn dưới đây và gửi cho Tài qua Zalo hoặc tin nhắn nhé.</p>
+      <div class="msg" id="msg"></div>
+      <div class="row">
+        <button class="pill" id="copyMsg" type="button">Sao chép lời nhắn</button>
+        <button class="pill line" id="redo" type="button">Sửa lại</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h2>Hẹn gặp mọi người</h2>
+    <p>Sự hiện diện của mọi người là niềm vui và vinh hạnh lớn nhất của Tài trong ngày đặc biệt này.</p>
+    <p class="sign">Lương Chí Tài</p>
+    <div class="row">
+      <a class="fbtn" id="calBtn" href="#" target="_blank" rel="noopener noreferrer">Thêm vào Google Calendar</a>
+      <a class="fbtn" href="#top">Xem lại thiệp</a>
+    </div>
+    <details>
+      <summary>Dành cho Tài: tạo link mời riêng từng khách</summary>
+      <label for="gName">Tên khách (ví dụ: Thầy Hùng, Cô Lan, Anh Minh)</label>
+      <input id="gName" autocomplete="off" placeholder="Nhập tên khách mời">
+      <label for="gBase">Link thiệp gốc (dán một lần, máy sẽ nhớ)</label>
+      <input id="gBase" autocomplete="off" placeholder="https://...">
+      <code class="gout" id="gOut">Nhập tên để tạo link</code>
+      <button class="fbtn" id="gCopy" type="button">Sao chép link</button>
+    </details>
+  </footer>
+</main>
+
+<button id="music" type="button" hidden aria-pressed="false" aria-label="Bật nhạc nền">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+</button>
+
+<script>
+{
+  const EVENT = new Date(2026, 11, 24, 8, 30, 0);
+  const $ = id => document.getElementById(id);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Tên khách: #g-<hex utf8> (artifact chỉ giữ hash) hoặc ?k=Tên (khi tự host)
+  const toHex = s => [...new TextEncoder().encode(s)].map(b => b.toString(16).padStart(2,'0')).join('');
+  const fromHex = h => { try { return new TextDecoder('utf-8',{fatal:true}).decode(new Uint8Array(h.match(/../g).map(x => parseInt(x,16)))); } catch { return ''; } };
+  const readGuest = () => {
+    const m = location.hash.match(/^#g-([0-9a-f]{2,240})$/i);
+    const q = new URLSearchParams(location.search).get('k');
+    return ((m ? fromHex(m[1]) : q) || '').trim().slice(0, 60);
+  };
+  const showGuest = () => {
+    const g = readGuest();
+    $('pGuest').textContent = g;
+    $('inGuest').textContent = g || 'bạn';
+    if (g) { $('gLead').textContent = g; if (!$('rName').value) $('rName').value = g; }
+  };
+  showGuest();
+  addEventListener('hashchange', () => { if (/^#g-/.test(location.hash)) showGuest(); });
+
+  // Âm thanh: tổng hợp bằng Web Audio (không cần file)
+  const N = m => 440 * 2 ** ((m - 69) / 12);
+  const CHORDS = [[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]];
+  const MEL = [
+    [79,0,76,77,79,0,72,0],[76,0,72,74,76,0,69,0],
+    [77,76,74,72,74,0,69,0],[71,72,74,0,79,0,74,0],
+    [79,0,81,79,77,76,77,0],[76,0,74,72,72,0,69,0],
+    [77,0,76,74,72,74,76,0],[74,0,71,0,72,0,0,0]
+  ];
+  const ARP = [0,1,2,3,2,1,0,2];
+  const EIGHTH = 60 / 72 / 2;
+  let ac, out, noise, timer, nextT = 0, step = 0, playing = false;
+  const ensureAC = () => {
+    if (ac) return ac;
+    ac = new (window.AudioContext || window.webkitAudioContext)();
+    out = ac.createGain(); out.gain.value = .75;
+    const len = ac.sampleRate * 2.6, ir = ac.createBuffer(2, len, ac.sampleRate);
+    for (let c = 0; c < 2; c++) { const d = ir.getChannelData(c); for (let k = 0; k < len; k++) d[k] = (Math.random()*2-1) * (1 - k/len) ** 3; }
+    const rv = ac.createConvolver(), wet = ac.createGain(); rv.buffer = ir; wet.gain.value = .4;
+    out.connect(ac.destination); out.connect(rv).connect(wet).connect(ac.destination);
+    noise = ac.createBuffer(1, ac.sampleRate, ac.sampleRate);
+    const d = noise.getChannelData(0); for (let k = 0; k < d.length; k++) d[k] = Math.random()*2-1;
+    return ac;
+  };
+  const pluck = (m, t, g, dur) => {
+    const o = ac.createOscillator(), o2 = ac.createOscillator(), e = ac.createGain(), e2 = ac.createGain();
+    o.frequency.value = N(m); o2.frequency.value = N(m) * 2; o2.type = 'triangle'; e2.gain.value = .22;
+    o.connect(e); o2.connect(e2).connect(e); e.connect(out);
+    e.gain.setValueAtTime(0, t);
+    e.gain.linearRampToValueAtTime(g, t + .008);
+    e.gain.exponentialRampToValueAtTime(.0001, t + dur);
+    o.start(t); o2.start(t); o.stop(t + dur); o2.stop(t + dur);
+  };
+  // dấu sáp nứt: tiếng tách khô, nhỏ, có độ vang
+  const crack = (t, g = 1) => {
+    const s = ac.createBufferSource(), bp = ac.createBiquadFilter(), e = ac.createGain();
+    s.buffer = noise; bp.type = 'bandpass'; bp.frequency.value = 3000; bp.Q.value = 1.1;
+    s.connect(bp).connect(e).connect(out);
+    e.gain.setValueAtTime(.7 * g, t); e.gain.exponentialRampToValueAtTime(.001, t + .05);
+    s.start(t, Math.random()*.5, .06);
+    const o = ac.createOscillator(), e2 = ac.createGain();
+    o.frequency.setValueAtTime(180, t); o.frequency.exponentialRampToValueAtTime(70, t + .1);
+    o.connect(e2).connect(out);
+    e2.gain.setValueAtTime(.25 * g, t); e2.gain.exponentialRampToValueAtTime(.001, t + .12);
+    o.start(t); o.stop(t + .14);
+  };
+  // chuông lấp lánh khi bìa tan: rải nốt cao, nhẹ
+  const chime = t => [84, 88, 91, 96, 91, 100].forEach((m, i) => pluck(m, t + i * .11, .05, 2.4));
+  const sched = () => {
+    while (nextT < ac.currentTime + .4) {
+      const bar = Math.floor(step / 8) % MEL.length, i = step % 8;
+      pluck(CHORDS[bar % 4][ARP[i]] + 12, nextT, .045, 1.8);
+      if (MEL[bar][i]) pluck(MEL[bar][i], nextT, .075, 2.4);
+      nextT += EIGHTH; step++;
+    }
+  };
+  const syncBtn = () => {
+    const b = $('music');
+    b.hidden = false;
+    b.setAttribute('aria-pressed', playing);
+    b.setAttribute('aria-label', playing ? 'Tắt nhạc nền' : 'Bật nhạc nền');
+    b.classList.toggle('on', playing);
+  };
+  const startMusic = () => {
+    try {
+      ensureAC(); ac.resume();
+      nextT = ac.currentTime + .1;
+      clearInterval(timer); timer = setInterval(sched, 100); sched();
+      playing = true;
+    } catch { playing = false; }
+    syncBtn();
+  };
+  const stopMusic = () => { clearInterval(timer); ac?.suspend(); playing = false; syncBtn(); };
+  $('music').addEventListener('click', () => playing ? stopMusic() : startMusic());
+  document.addEventListener('visibilitychange', () => { if (playing) document.hidden ? ac.suspend() : ac.resume(); });
+
+  // Mở thiệp: dấu sáp nứt, vệt sáng lướt qua, bìa tan thành trang thư
+  const stage = $('stage'), seal = $('seal'), btn = $('openBtn');
+  const petals = () => {
+    if (reduce) return;
+    const cols = ['#f5df9b','#e8cf8a','#fff6dc','#d9b86a'];
+    for (let i = 0; i < 26; i++) {
+      const s = document.createElement('span');
+      s.className = 'petal';
+      s.style.left = Math.random()*100 + 'vw';
+      s.style.background = cols[i % 4];
+      s.style.setProperty('--dx', (Math.random()*80 - 40) + 'px');
+      s.style.opacity = .5 + Math.random()*.5;
+      s.style.animationDuration = 5 + Math.random()*4 + 's';
+      s.style.animationDelay = Math.random()*1.5 + 's';
+      document.body.appendChild(s);
+      s.addEventListener('animationend', () => s.remove());
+    }
+  };
+  if (!reduce) for (let i = 0; i < 18; i++) {
+    const d = document.createElement('i'), r = Math.random;
+    d.style.cssText = `left:${r()*100}%;--z:${2+r()*3}px;--o:${.25+r()*.5};--dx:${r()*60-30}px;--d:${12+r()*12}s;--w:${-r()*20}s`;
+    $('dust').appendChild(d);
+  }
+  const toContent = () => $('inv').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'});
+  let opened = false;
+  const openCard = () => {
+    opened = true; btn.disabled = true;
+    let t0 = 0;
+    try { ensureAC(); ac.resume(); t0 = ac.currentTime + .05; } catch {}
+    const sfx = fn => { try { if (ac) fn(); } catch {} };
+    const done = () => { $('inv').hidden = false; btn.disabled = false; $('openLbl').textContent = 'Xem thiệp'; };
+    if (reduce) { seal.classList.add('cracked','broken'); stage.classList.add('open'); startMusic(); done(); return; }
+    seal.classList.add('press');
+    sfx(() => crack(t0 + .14, .8));
+    setTimeout(() => seal.classList.add('cracked'), 140);
+    sfx(() => crack(t0 + .42, 1));
+    setTimeout(() => seal.classList.add('broken'), 420);
+    setTimeout(() => stage.classList.add('glint'), 700);
+    sfx(() => chime(t0 + 1.25));
+    setTimeout(() => { stage.classList.add('open'); petals(); }, 1300);
+    setTimeout(startMusic, 3000);
+    setTimeout(done, 3400);
+  };
+  btn.addEventListener('click', () => opened ? toContent() : openCard());
+  stage.addEventListener('click', () => { if (!opened) openCard(); });
+
+  // Đếm ngược
+  const tick = () => {
+    const ms = EVENT - new Date();
+    if (ms <= 0) { $('count').hidden = true; return; }
+    const s = Math.floor(ms/1000);
+    $('cd').textContent = Math.floor(s/86400);
+    $('ch').textContent = Math.floor(s%86400/3600);
+    $('cm').textContent = Math.floor(s%3600/60);
+    $('cs').textContent = s%60;
+  };
+  tick(); setInterval(tick, 1000);
+
+  // Hồi âm: soạn lời nhắn để khách gửi cho Tài (trang không có máy chủ nhận)
+  $('rsvp').addEventListener('submit', e => {
+    e.preventDefault();
+    const name = $('rName').value.trim();
+    const att = document.querySelector('input[name=att]:checked');
+    if (name.length < 2) { $('rErr').textContent = 'Bạn nhập giúp Tài họ tên nhé.'; $('rName').focus(); return; }
+    if (!att) { $('rErr').textContent = 'Bạn chọn giúp Tài khung giờ nhé.'; return; }
+    $('rErr').textContent = '';
+    const wish = $('rWish').value.trim();
+    $('msg').textContent = 'Tài ơi, mình là ' + name + '. ' + att.value + (wish ? '\nLời chúc: ' + wish : '') + '\nChúc mừng Tài tốt nghiệp!';
+    $('rsvp').hidden = true; $('done').hidden = false;
+  });
+  $('redo').addEventListener('click', () => { $('done').hidden = true; $('rsvp').hidden = false; });
+  $('copyMsg').addEventListener('click', async () => {
+    const b = $('copyMsg');
+    try { await navigator.clipboard.writeText($('msg').textContent); b.textContent = 'Đã sao chép'; }
+    catch { b.textContent = 'Hãy bôi đen và chép tay'; }
+    setTimeout(() => b.textContent = 'Sao chép lời nhắn', 1800);
+  });
+
+  // Google Calendar (giờ VN = UTC+7)
+  $('calBtn').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+    + '&text=' + encodeURIComponent('Lễ tốt nghiệp Lương Chí Tài')
+    + '&dates=20261224T023000Z/20261224T050000Z'
+    + '&location=' + encodeURIComponent('Hội trường A, Học viện Kỹ thuật Quân sự, 236 Hoàng Quốc Việt, Hà Nội');
+
+  // Tạo link mời
+  try { $('gBase').value = localStorage.getItem('thiep_base') || (/github\.io$/.test(location.host) ? location.origin + location.pathname : ''); } catch {}
+  const build = () => {
+    const n = $('gName').value.trim();
+    const b = $('gBase').value.trim().replace(/#.*$/, '');
+    try { localStorage.setItem('thiep_base', b); } catch {}
+    $('gOut').textContent = n ? b + '#g-' + toHex(n) : 'Nhập tên để tạo link';
+  };
+  $('gName').addEventListener('input', build);
+  $('gBase').addEventListener('input', build);
+  $('gCopy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText($('gOut').textContent); $('gCopy').textContent = 'Đã chép'; }
+    catch { $('gCopy').textContent = 'Hãy chép tay'; }
+    setTimeout(() => $('gCopy').textContent = 'Sao chép link', 1600);
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
